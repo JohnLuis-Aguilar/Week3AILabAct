@@ -39,3 +39,14 @@ while True:
     print("-" * 50)
 print("Library kiosk session ended.")
 print("Total students allowed to borrow:", allowed_students)
+
+#6.) using a .lower() method to convert the input to lowercase ensures that 
+# the program can handle user input in eny letter cases. By using this method,even user use 
+# Uppercases or lowercase input, the program cant cause an error
+
+#7.) the rules says that regardless of their status, even they are active or suspended. they need to follow the rules
+# that if they have overdue books they need to return it to borrow another books. that mean the overdue book is the priority.
+
+#8.) No, it must be an Error Borrowing books '0' is that mean you dont want to borrow any books
+#  and also the negative numbers is invalid input. 
+
